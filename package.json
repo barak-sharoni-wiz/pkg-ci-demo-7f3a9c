@@ -1,0 +1,19 @@
+{
+  "name": "@baraksharoniwiz/ci-utils",
+  "version": "0.0.1",
+  "description": "Internal CI configuration utilities",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/barak-sharoni-wiz/pkg-ci-demo-7f3a9c.git"
+  },
+  "scripts": {
+    "build": "node -e \"console.log('build complete')\"",
+    "test": "node test.mjs"
+  }
+}
