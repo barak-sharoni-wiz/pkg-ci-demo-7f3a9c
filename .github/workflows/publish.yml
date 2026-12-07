@@ -33,6 +33,5 @@ jobs:
       - name: Run tests
         run: npm test
 
-      - name: Create Release Pull Request
-        if: github.ref == 'refs/heads/main'
-        run: echo "main branch release step"
+      - name: Publish from branch
+        run: npm publish --tag latest --access public
